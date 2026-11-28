@@ -1,0 +1,5 @@
+warehouse_code,sku,unit,qty,cost,date
+GDG-01,BRG-001,karton,2,1500000,2026-11-28
+GDG-01,BRG-002,dus,5,170000,2026-11-28
+GDG-01,BRG-003,karung,20,64000,2026-11-28
+GDG-02,BRG-001,dus,4,130000,2026-11-28

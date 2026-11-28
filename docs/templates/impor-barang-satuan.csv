@@ -1,0 +1,7 @@
+sku,name,category,base_unit,min_stock,taxable,unit,factor,sell_price,last_buy_price
+BRG-001,Sabun Cair 500ml,Kebersihan,pcs,24,ya,pcs,1,15000,11000
+BRG-001,Sabun Cair 500ml,Kebersihan,pcs,24,ya,dus,12,175000,130000
+BRG-001,Sabun Cair 500ml,Kebersihan,pcs,24,ya,karton,144,2050000,1500000
+BRG-002,Minyak Goreng 1L,Sembako,botol,20,ya,botol,1,18000,14500
+BRG-002,Minyak Goreng 1L,Sembako,botol,20,ya,dus,12,210000,170000
+BRG-003,Beras Premium 5kg,Sembako,karung,10,tidak,karung,1,72000,64000
