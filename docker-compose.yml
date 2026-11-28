@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: invory-postgres
+    restart: unless-stopped
+    ports:
+      - "${PGPORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: invory
+      POSTGRES_USER: invory
+      POSTGRES_PASSWORD: invory_dev
+      TZ: Asia/Jakarta
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invory -d invory"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - invory_pgdata:/var/lib/postgresql/data
+
+volumes:
+  invory_pgdata:
